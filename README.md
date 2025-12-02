@@ -41,7 +41,7 @@ A fun and interactive spinning wheel application that helps you make hilariously
 ### Option 1: Open Locally
 1. Clone or download this repository
 ```bash
-   git clone https://github.com/yourusername/spinning-wheel-decision-app.git
+   git clone  https://github.com/Devanand1017/spinning-wheel-decision-app
 ```
 2. Navigate to the project folder
 3. Open `index.html` in your preferred browser
@@ -52,7 +52,7 @@ A fun and interactive spinning wheel application that helps you make hilariously
 2. Go to **Settings → Pages**
 3. Select source branch: `main` → `/root`
 4. Click Save
-5. Your app will be live at: `https://yourusername.github.io/spinning-wheel-decision-app/`
+5. Your app will be live at: ` https://github.com/Devanand1017/spinning-wheel-decision-app/`
 
 ### Option 3: Run with Live Server
 1. Install the Live Server extension in VS Code
@@ -121,16 +121,6 @@ You can also customize colors by modifying the `colors` array in `script.js`.
 
 ---
 
-## 📸 Screenshots
-
-![Spinning Wheel Preview](https://via.placeholder.com/800x450.png?text=Spinning+Wheel+Screenshot)
-*The colorful spinning wheel with numbered slices*
-
-![Result Display](https://via.placeholder.com/800x450.png?text=Result+Display+Screenshot)
-*Your ridiculous decision revealed!*
-
----
-
 ## 🎯 Learning Outcomes
 
 This project demonstrates:
@@ -172,24 +162,6 @@ Created as part of the **Full Stack Software Development Program (CPL-5559-FSDS)
 ## 🙌 Acknowledgements
 
 - Created for **Week 13 WIL Project** — Final Build
-- Developed by **[Your Name]**
+- Developed by **Devanand Thulaseedharan**
 - Program: **Full Stack Software Development (CPL-5559-FSDS)**
-- Special thanks to Max (the flannel-clad tornado of sarcasm) for the inspiration
-
 ---
-
-## 📞 Contact
-
-Have questions or suggestions? Feel free to reach out!
-
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
-
----
-
-**Made with ❤️ and a lot of coffee ☕**
-
----
-
-*"When you can't decide, let fate (and chaos) choose for you!"* 🎡
